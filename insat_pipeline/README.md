@@ -18,7 +18,7 @@ insat_pipeline/
 ├── visualize.py       # Sanity-check plotting utilities
 ├── requirements.txt
 └── data/
-    ├── raw/           ← put your MOSDAC .h5 files here
+    ├── raw/           ← MOSDAC .h5 files here
     ├── processed/     ← pipeline writes .npy files here
     └── sequences/     ← sequence index .txt files
 ```
